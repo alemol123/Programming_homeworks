@@ -1,0 +1,2 @@
+/usr/bin/ar qc libwelcome.a CMakeFiles/welcome.dir/src/welcome.c.o
+/usr/bin/ranlib libwelcome.a
